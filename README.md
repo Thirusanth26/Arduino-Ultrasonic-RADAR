@@ -47,3 +47,9 @@ The detected object's angle and distance are sent to the computer for RADAR visu
 
 ## Project Status
 Working Prototype
+## Project Gallery
+
+### RADAR Hardware Setup
+
+![RADAR Setup](WhatsApp%20Image%202026-12-11%20at%206.33.00%20PM.jpeg)
+
