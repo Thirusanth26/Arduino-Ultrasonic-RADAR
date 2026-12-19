@@ -58,3 +58,13 @@ Working Prototype
 ### RADAR Hardware Setup
 
 ![RADAR Setup](WhatsApp%20Image%202026-12-11%20at%206.33.00%20PM.jpeg)
+## Project Gallery
+
+### RADAR Hardware Setup
+![RADAR Setup](WhatsApp%20Image%202026-12-11%20at%206.33.00%20PM.jpeg)
+
+### RADAR Output
+![RADAR Output](WhatsApp%20Image%202026-12-11%20at%206.33.11%20PM.jpeg)
+
+### RADAR Visualization
+![RADAR Visualization](WhatsApp%20Image%202026-12-19%20at%209.34.09%20AM.jpeg)
